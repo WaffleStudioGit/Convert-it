@@ -198,3 +198,113 @@ public enum TipTax {
         return TipTaxResult(subtotal: subtotal, tax: tax, tip: tip, total: subtotal + tax + tip)
     }
 }
+
+// MARK: - Current divider
+
+public struct CurrentDividerResult: Hashable, Sendable {
+    public var i1: Double
+    public var i2: Double
+
+    public init(i1: Double, i2: Double) {
+        self.i1 = i1
+        self.i2 = i2
+    }
+}
+
+public enum CurrentDivider {
+    /// Parallel branch currents: I1 = Itotal × R2/(R1+R2), I2 = Itotal × R1/(R1+R2).
+    public static func split(totalAmps: Double, r1: Double, r2: Double) -> CurrentDividerResult? {
+        let sum = r1 + r2
+        guard sum != 0 else { return nil }
+        return CurrentDividerResult(
+            i1: totalAmps * r2 / sum,
+            i2: totalAmps * r1 / sum
+        )
+    }
+}
+
+// MARK: - Inductor
+
+public enum InductorMath {
+    public static func reactance(henries: Double, frequencyHz: Double) -> Double? {
+        guard henries > 0, frequencyHz > 0 else { return nil }
+        return 2 * Double.pi * frequencyHz * henries
+    }
+
+    public static func formatHenries(_ h: Double) -> String {
+        let absv = abs(h)
+        if absv >= 1 { return String(format: "%.4g H", h) }
+        if absv >= 1e-3 { return String(format: "%.4g mH", h * 1e3) }
+        return String(format: "%.4g µH", h * 1e6)
+    }
+}
+
+// MARK: - Frequency / period
+
+public enum FrequencyPeriod {
+    public static func period(fromFrequencyHz f: Double) -> Double? {
+        guard f > 0 else { return nil }
+        return 1 / f
+    }
+
+    public static func frequency(fromPeriodSeconds t: Double) -> Double? {
+        guard t > 0 else { return nil }
+        return 1 / t
+    }
+
+    public static func wavelengthMeters(frequencyHz: Double, speedOfLight: Double = 299_792_458) -> Double? {
+        guard frequencyHz > 0 else { return nil }
+        return speedOfLight / frequencyHz
+    }
+}
+
+// MARK: - Duty cycle / PWM
+
+public struct DutyCycleResult: Hashable, Sendable {
+    public var dutyPercent: Double
+    public var highTime: Double
+    public var lowTime: Double
+    public var period: Double
+
+    public init(dutyPercent: Double, highTime: Double, lowTime: Double, period: Double) {
+        self.dutyPercent = dutyPercent
+        self.highTime = highTime
+        self.lowTime = lowTime
+        self.period = period
+    }
+}
+
+public enum DutyCycle {
+    public static func fromHighLow(highSeconds: Double, lowSeconds: Double) -> DutyCycleResult? {
+        let period = highSeconds + lowSeconds
+        guard period > 0, highSeconds >= 0, lowSeconds >= 0 else { return nil }
+        return DutyCycleResult(
+            dutyPercent: highSeconds / period * 100,
+            highTime: highSeconds,
+            lowTime: lowSeconds,
+            period: period
+        )
+    }
+
+    public static func fromFrequency(dutyPercent: Double, frequencyHz: Double) -> DutyCycleResult? {
+        guard frequencyHz > 0, (0...100).contains(dutyPercent) else { return nil }
+        let period = 1 / frequencyHz
+        let high = period * dutyPercent / 100
+        return DutyCycleResult(
+            dutyPercent: dutyPercent,
+            highTime: high,
+            lowTime: period - high,
+            period: period
+        )
+    }
+}
+
+// MARK: - Battery runtime
+
+public enum BatteryRuntime {
+    /// Hours ≈ capacity_mAh / load_mA (ideal, no Peukert).
+    public static func hours(capacityMah: Double, loadMa: Double) -> Double? {
+        guard capacityMah > 0, loadMa > 0 else { return nil }
+        return capacityMah / loadMa
+    }
+}

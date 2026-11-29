@@ -36,4 +36,22 @@ final class MoreToolsTests: XCTestCase {
         XCTAssertEqual(r.tip, 20, accuracy: 1e-9)
         XCTAssertEqual(r.total, 130, accuracy: 1e-9)
     }
+
+    func testCurrentDivider() {
+        let r = CurrentDivider.split(totalAmps: 2, r1: 100, r2: 100)!
+        XCTAssertEqual(r.i1, 1, accuracy: 1e-9)
+        XCTAssertEqual(r.i2, 1, accuracy: 1e-9)
+    }
+
+    func testInductorAndFrequency() {
+        let xl = InductorMath.reactance(henries: 0.001, frequencyHz: 1000)!
+        XCTAssertEqual(xl, 2 * .pi, accuracy: 1e-9)
+        XCTAssertEqual(FrequencyPeriod.period(fromFrequencyHz: 50)!, 0.02, accuracy: 1e-12)
+    }
+
+    func testDutyAndBattery() {
+        let d = DutyCycle.fromFrequency(dutyPercent: 25, frequencyHz: 1000)!
+        XCTAssertEqual(d.highTime, 0.00025, accuracy: 1e-12)
+        XCTAssertEqual(BatteryRuntime.hours(capacityMah: 2000, loadMa: 100)!, 20, accuracy: 1e-9)
+    }
 }

@@ -40,64 +40,71 @@ struct BandSwatch: View {
     }
 }
 
-/// Flat schematic resistor with tappable bands.
+/// Compact axial resistor (phone-sized), not a full-width bar.
 struct ResistorBodyView: View {
     let bands: [BandColor]
     var selectedIndex: Int? = nil
     var onSelectBand: ((Int) -> Void)? = nil
 
+    /// Compact axial proportions (~3:1), centered — not a full-width bar.
+    private let bodyWidth: CGFloat = 132
+    private let bodyHeight: CGFloat = 44
+    private let leadWidth: CGFloat = 18
+    private var bandWidth: CGFloat { bands.count >= 6 ? 7 : 9 }
+    private var bandSpacing: CGFloat { bands.count >= 6 ? 4 : 6 }
+
     var body: some View {
-        ZStack {
-            // Leads
-            HStack(spacing: 0) {
-                Capsule().fill(CIColor.grayDim).frame(width: 28, height: 4)
-                Spacer(minLength: 0)
-                Capsule().fill(CIColor.grayDim).frame(width: 28, height: 4)
+        HStack(spacing: 0) {
+            Capsule()
+                .fill(CIColor.grayDim)
+                .frame(width: leadWidth, height: 3)
+
+            ZStack {
+                Capsule()
+                    .fill(
+                        LinearGradient(
+                            colors: [
+                                Color(red: 0.86, green: 0.74, blue: 0.52),
+                                Color(red: 0.72, green: 0.58, blue: 0.36)
+                            ],
+                            startPoint: .top,
+                            endPoint: .bottom
+                        )
+                    )
+                    .overlay {
+                        Capsule()
+                            .strokeBorder(CIColor.primary.opacity(0.2), lineWidth: 1)
+                    }
+
+                HStack(spacing: bandSpacing) {
+                    ForEach(Array(bands.enumerated()), id: \.offset) { index, band in
+                        Button {
+                            onSelectBand?(index)
+                        } label: {
+                            RoundedRectangle(cornerRadius: 2, style: .continuous)
+                                .fill(ResistorPalette.color(for: band))
+                                .frame(width: bandWidth, height: bodyHeight)
+                                .overlay {
+                                    RoundedRectangle(cornerRadius: 2, style: .continuous)
+                                        .strokeBorder(
+                                            selectedIndex == index ? CIColor.accent : .clear,
+                                            lineWidth: 2
+                                        )
+                                }
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityLabel("\(bandRole(index)): \(band.displayName)")
+                    }
+                }
             }
-            .padding(.horizontal, 8)
+            .frame(width: bodyWidth, height: bodyHeight)
 
             Capsule()
-                .fill(
-                    LinearGradient(
-                        colors: [
-                            Color(red: 0.86, green: 0.74, blue: 0.52),
-                            Color(red: 0.72, green: 0.58, blue: 0.36)
-                        ],
-                        startPoint: .top,
-                        endPoint: .bottom
-                    )
-                )
-                .frame(height: 64)
-                .overlay {
-                    Capsule()
-                        .strokeBorder(CIColor.primary.opacity(0.2), lineWidth: 1)
-                }
-                .padding(.horizontal, 36)
-
-            HStack(spacing: bands.count > 4 ? 8 : 12) {
-                ForEach(Array(bands.enumerated()), id: \.offset) { index, band in
-                    Button {
-                        onSelectBand?(index)
-                    } label: {
-                        RoundedRectangle(cornerRadius: 3, style: .continuous)
-                            .fill(ResistorPalette.color(for: band))
-                            .frame(width: 14, height: 64)
-                            .overlay {
-                                RoundedRectangle(cornerRadius: 3, style: .continuous)
-                                    .strokeBorder(
-                                        selectedIndex == index ? CIColor.accent : .clear,
-                                        lineWidth: 2
-                                    )
-                            }
-                    }
-                    .buttonStyle(.plain)
-                    .accessibilityLabel("\(bandRole(index)): \(band.displayName)")
-                }
-            }
-            .padding(.horizontal, 52)
+                .fill(CIColor.grayDim)
+                .frame(width: leadWidth, height: 3)
         }
-        .frame(height: 72)
-        .padding(.horizontal, 12)
+        .frame(height: bodyHeight + 8)
+        .frame(maxWidth: .infinity)
         .accessibilityElement(children: .contain)
     }
 
