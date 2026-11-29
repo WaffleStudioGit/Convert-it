@@ -37,23 +37,32 @@ struct PercentageView: View {
                     }
                 }
                 .pickerStyle(.segmented)
+                .listRowBackground(CIColor.elevated)
             }
 
             Section(inputsTitle) {
                 TextField(firstLabel, text: $a)
                     .keyboardType(.decimalPad)
+                    .listRowBackground(CIColor.elevated)
                 TextField(secondLabel, text: $b)
                     .keyboardType(.decimalPad)
+                    .listRowBackground(CIColor.elevated)
             }
 
             Section("Result") {
                 Text(output)
                     .font(AppTheme.resultFont)
+                    .foregroundStyle(CIColor.primary)
                     .textSelection(.enabled)
+                    .listRowBackground(CIColor.elevated)
             }
         }
+        .gruvboxFormChrome()
         .navigationTitle("Percentage")
         .navigationBarTitleDisplayMode(.inline)
+        .toolbarBackground(CIColor.elevated, for: .navigationBar)
+        .toolbarBackground(.visible, for: .navigationBar)
+        .toolbarColorScheme(.dark, for: .navigationBar)
     }
 
     private var inputsTitle: String {

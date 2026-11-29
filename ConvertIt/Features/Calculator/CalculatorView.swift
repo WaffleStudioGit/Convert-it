@@ -39,6 +39,9 @@ struct CalculatorView: View {
             .padding(.bottom, 8)
             .background(CIColor.grouped)
             .navigationTitle("Calculate")
+            .toolbarBackground(CIColor.elevated, for: .navigationBar)
+            .toolbarBackground(.visible, for: .navigationBar)
+            .toolbarColorScheme(.dark, for: .navigationBar)
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) {
                     Button(showMixed ? "a b/c" : "a/b") {
@@ -48,6 +51,7 @@ struct CalculatorView: View {
                         }
                     }
                     .font(.subheadline.weight(.semibold))
+                    .foregroundStyle(CIColor.accent)
                     .accessibilityLabel(showMixed ? "Showing mixed numbers" : "Showing improper fractions")
                 }
             }
@@ -151,7 +155,7 @@ struct CalculatorView: View {
 
         private var foreground: Color {
             switch key.role {
-            case .op: return .white
+            case .op: return Gruvbox.bgHard
             default: return CIColor.primary
             }
         }

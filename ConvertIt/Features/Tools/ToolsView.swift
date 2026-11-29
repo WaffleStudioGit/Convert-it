@@ -14,6 +14,8 @@ struct ToolsView: View {
                             systemImage: "bolt.fill"
                         )
                     }
+                    .listRowBackground(CIColor.elevated)
+
                     NavigationLink {
                         LedResistorView()
                     } label: {
@@ -23,6 +25,7 @@ struct ToolsView: View {
                             systemImage: "lightbulb.fill"
                         )
                     }
+                    .listRowBackground(CIColor.elevated)
                 }
 
                 Section("Math") {
@@ -35,6 +38,7 @@ struct ToolsView: View {
                             systemImage: "percent"
                         )
                     }
+                    .listRowBackground(CIColor.elevated)
                 }
 
                 Section("Reference") {
@@ -47,9 +51,14 @@ struct ToolsView: View {
                             systemImage: "function"
                         )
                     }
+                    .listRowBackground(CIColor.elevated)
                 }
             }
+            .gruvboxFormChrome()
             .navigationTitle("Tools")
+            .toolbarBackground(CIColor.elevated, for: .navigationBar)
+            .toolbarBackground(.visible, for: .navigationBar)
+            .toolbarColorScheme(.dark, for: .navigationBar)
         }
     }
 }
