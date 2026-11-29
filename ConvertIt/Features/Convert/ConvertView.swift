@@ -66,6 +66,9 @@ struct ConvertView: View {
             }
             .background(CIColor.grouped)
             .navigationTitle("Convert")
+            .toolbarBackground(CIColor.elevated, for: .navigationBar)
+            .toolbarBackground(.visible, for: .navigationBar)
+            .toolbarColorScheme(.dark, for: .navigationBar)
             .onChange(of: category) { _, newValue in
                 let list = UnitConverter.units(for: newValue)
                 fromUnitId = list.first?.id ?? fromUnitId
@@ -92,7 +95,7 @@ struct ConvertView: View {
                             .padding(.horizontal, 12)
                             .padding(.vertical, 8)
                             .background(
-                                cat == category ? CIColor.accent.opacity(0.16) : CIColor.fill,
+                                cat == category ? CIColor.accent.opacity(0.22) : CIColor.fill,
                                 in: Capsule()
                             )
                             .foregroundStyle(cat == category ? CIColor.accent : CIColor.primary)

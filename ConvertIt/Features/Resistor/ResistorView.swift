@@ -45,6 +45,9 @@ struct ResistorView: View {
             }
             .background(CIColor.grouped)
             .navigationTitle("Resistor")
+            .toolbarBackground(CIColor.elevated, for: .navigationBar)
+            .toolbarBackground(.visible, for: .navigationBar)
+            .toolbarColorScheme(.dark, for: .navigationBar)
             .onChange(of: bandCount) { _, newValue in
                 resizeBands(to: newValue)
             }

@@ -19,26 +19,32 @@ struct ConstantsView: View {
                 HStack {
                     Text(constant.symbol)
                         .font(.headline.monospaced())
+                        .foregroundStyle(CIColor.highlight)
                     Spacer()
                     Text(format(constant))
                         .font(.body.monospacedDigit())
-                        .foregroundStyle(.secondary)
+                        .foregroundStyle(CIColor.secondary)
                         .textSelection(.enabled)
                 }
                 Text(constant.name)
                     .font(.subheadline)
-                    .foregroundStyle(.secondary)
+                    .foregroundStyle(CIColor.secondary)
                 if !constant.unit.isEmpty {
                     Text(constant.unit)
                         .font(.caption)
-                        .foregroundStyle(.tertiary)
+                        .foregroundStyle(CIColor.tertiary)
                 }
             }
             .padding(.vertical, 2)
+            .listRowBackground(CIColor.elevated)
         }
+        .gruvboxFormChrome()
         .searchable(text: $query, prompt: "Search constants")
         .navigationTitle("Constants")
         .navigationBarTitleDisplayMode(.inline)
+        .toolbarBackground(CIColor.elevated, for: .navigationBar)
+        .toolbarBackground(.visible, for: .navigationBar)
+        .toolbarColorScheme(.dark, for: .navigationBar)
     }
 
     private func format(_ c: ScientificConstant) -> String {

@@ -23,6 +23,12 @@ struct RootTabView: View {
                     Label("Tools", systemImage: "wrench.and.screwdriver")
                 }
         }
+        .tint(CIColor.accent)
+        .preferredColorScheme(.dark)
+        .toolbarBackground(CIColor.elevated, for: .tabBar)
+        .toolbarBackground(.visible, for: .tabBar)
+        .toolbarColorScheme(.dark, for: .tabBar)
+        .background(CIColor.canvas.ignoresSafeArea())
     }
 }
 

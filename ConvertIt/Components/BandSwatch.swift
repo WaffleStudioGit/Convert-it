@@ -32,7 +32,7 @@ struct BandSwatch: View {
             .overlay {
                 Circle()
                     .strokeBorder(
-                        Color.primary.opacity(selected ? 0.85 : 0.35),
+                        CIColor.primary.opacity(selected ? 0.9 : 0.4),
                         lineWidth: selected ? 2.5 : 1
                     )
             }
@@ -60,7 +60,7 @@ struct ResistorBodyView: View {
                 .frame(height: 56)
                 .overlay {
                     Capsule()
-                        .strokeBorder(Color.primary.opacity(0.12), lineWidth: 1)
+                        .strokeBorder(CIColor.primary.opacity(0.18), lineWidth: 1)
                 }
 
             HStack(spacing: 10) {
