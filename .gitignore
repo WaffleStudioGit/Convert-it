@@ -1,0 +1,22 @@
+# Xcode
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.convertcore/
+.swiftpm/
+Package.resolved
+ConvertCore/.build/
+
+# macOS
+.DS_Store
+
+# Cursor / IDE
+.idea/
