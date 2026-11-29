@@ -46,11 +46,12 @@ struct ResistorBodyView: View {
     var selectedIndex: Int? = nil
     var onSelectBand: ((Int) -> Void)? = nil
 
-    private let bodyWidth: CGFloat = 168
-    private let bodyHeight: CGFloat = 40
-    private let leadWidth: CGFloat = 22
-    private var bandWidth: CGFloat { bands.count >= 6 ? 8 : 10 }
-    private var bandSpacing: CGFloat { bands.count >= 6 ? 5 : 7 }
+    /// Compact axial proportions (~3:1), centered — not a full-width bar.
+    private let bodyWidth: CGFloat = 132
+    private let bodyHeight: CGFloat = 44
+    private let leadWidth: CGFloat = 18
+    private var bandWidth: CGFloat { bands.count >= 6 ? 7 : 9 }
+    private var bandSpacing: CGFloat { bands.count >= 6 ? 4 : 6 }
 
     var body: some View {
         HStack(spacing: 0) {
