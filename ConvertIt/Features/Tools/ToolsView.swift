@@ -5,53 +5,22 @@ struct ToolsView: View {
         NavigationStack {
             List {
                 Section("Circuits") {
-                    NavigationLink {
-                        OhmsLawView()
-                    } label: {
-                        ToolRow(
-                            title: "Ohm’s Law",
-                            subtitle: "Solve V, I, R, and power",
-                            systemImage: "bolt.fill"
-                        )
-                    }
-                    .listRowBackground(CIColor.elevated)
-
-                    NavigationLink {
-                        LedResistorView()
-                    } label: {
-                        ToolRow(
-                            title: "LED Resistor",
-                            subtitle: "Series resistor from Vs, Vf, If",
-                            systemImage: "lightbulb.fill"
-                        )
-                    }
-                    .listRowBackground(CIColor.elevated)
+                    toolLink("Ohm’s Law", "Solve V, I, R, and power", "bolt.fill") { OhmsLawView() }
+                    toolLink("LED Resistor", "Series resistor from Vs, Vf, If", "lightbulb.fill") { LedResistorView() }
+                    toolLink("Voltage Divider", "Vin, R1, R2 → Vout", "slider.horizontal.3") { VoltageDividerView() }
+                    toolLink("Capacitor", "Code decode and reactance Xc", "memorychip") { CapacitorView() }
+                    toolLink("Wire AWG", "Diameter, area, Ω/km", "line.3.horizontal") { WireAWGView() }
                 }
 
                 Section("Math") {
-                    NavigationLink {
-                        PercentageView()
-                    } label: {
-                        ToolRow(
-                            title: "Percentage",
-                            subtitle: "Of, change, increase",
-                            systemImage: "percent"
-                        )
-                    }
-                    .listRowBackground(CIColor.elevated)
+                    toolLink("Percentage", "Of, change, increase", "percent") { PercentageView() }
+                    toolLink("Decibel Gain", "Ratio ↔ dB (V or P)", "waveform.path") { DecibelView() }
+                    toolLink("Number Base", "Bin · Oct · Dec · Hex", "number") { NumberBaseView() }
+                    toolLink("Tip & Tax", "Bill totals with tip and tax", "dollarsign.circle") { TipTaxView() }
                 }
 
                 Section("Reference") {
-                    NavigationLink {
-                        ConstantsView()
-                    } label: {
-                        ToolRow(
-                            title: "Constants",
-                            subtitle: "Searchable physical constants",
-                            systemImage: "function"
-                        )
-                    }
-                    .listRowBackground(CIColor.elevated)
+                    toolLink("Constants", "Searchable physical constants", "function") { ConstantsView() }
                 }
             }
             .gruvboxFormChrome()
@@ -60,6 +29,19 @@ struct ToolsView: View {
             .toolbarBackground(.visible, for: .navigationBar)
             .toolbarColorScheme(.dark, for: .navigationBar)
         }
+    }
+
+    @ViewBuilder
+    private func toolLink<Dest: View>(
+        _ title: String,
+        _ subtitle: String,
+        _ systemImage: String,
+        @ViewBuilder destination: () -> Dest
+    ) -> some View {
+        NavigationLink(destination: destination) {
+            ToolRow(title: title, subtitle: subtitle, systemImage: systemImage)
+        }
+        .listRowBackground(CIColor.elevated)
     }
 }
 
@@ -72,9 +54,10 @@ struct ToolRow: View {
         Label {
             VStack(alignment: .leading, spacing: 2) {
                 Text(title)
+                    .foregroundStyle(CIColor.primary)
                 Text(subtitle)
                     .font(.footnote)
-                    .foregroundStyle(.secondary)
+                    .foregroundStyle(CIColor.secondary)
             }
         } icon: {
             Image(systemName: systemImage)

@@ -30,8 +30,8 @@ swift test
 |-----|----------------|
 | **Convert** | Live dual-pane unit conversion (length, mass, temperature, volume, area, time, speed, data, angle, energy, pressure) with category chips and swap |
 | **Calculate** | Fraction calculator — exact rationals, mixed numbers (`1 1/2`), simplify, mixed ↔ improper toggle |
-| **Resistor** | Colors → Ω (4/5/6-band), Ω → colors, series/parallel networks |
-| **Tools** | Ohm’s law, LED series resistor, percentage helpers, searchable scientific constants |
+| **Resistor** | Tap-band graphic → Ω (4/5/6-band), Ω → colors (supports `4.7k`), series/parallel editor |
+| **Tools** | Ohm’s law, LED resistor, voltage divider, capacitor code/Xc, wire AWG, dB gain, number bases, tip & tax, percentage, constants |
 
 ## Architecture
 
@@ -39,11 +39,11 @@ swift test
 ConvertIt.xcodeproj          # iOS app
 ConvertIt/                   # SwiftUI shell (tabs, screens, theme)
 ConvertCore/                 # Pure Swift domain library (SPM)
-  Sources/ConvertCore/       # Fraction, Units, Resistor, Electronics
+  Sources/ConvertCore/       # Fraction, Units, Resistor, Electronics, MoreTools
   Tests/ConvertCoreTests/    # Unit tests
 ```
 
-UI follows the design system in the project store (`docs/ios-ui-design.md`): four-tab IA, semantic colors, teal-blue accent, Apple Calculator–style convert panes, and EIA resistor swatches.
+UI follows the design system in the project store (`docs/ios-ui-design.md`) with a classic dark Gruvbox theme: four-tab IA, orange accent, Apple Calculator–style convert panes, and EIA resistor swatches.
 
 ## Requirements
 

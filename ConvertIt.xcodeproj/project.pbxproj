@@ -7,38 +7,50 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		1DCD9CE130404FB7AB04D0F6 /* BandSwatch.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2D50EA9F9B04EC582C1EB6E /* BandSwatch.swift */; };
-		0FA85B11D3254CDEBB0A70E9 /* DisplayValue.swift in Sources */ = {isa = PBXBuildFile; fileRef = B94DC4C004634FD88AABAB85 /* DisplayValue.swift */; };
-		3AB290CEC7C94F04BCBD3335 /* ConvertItApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FEF4BDC3E284ED4802B839B /* ConvertItApp.swift */; };
-		116D3BD5AA8C42B2AAC4D7F9 /* CalculatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72661F3A0970421F8DF186B1 /* CalculatorView.swift */; };
-		1C85669B178949CBB9A16CEA /* ConvertView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 779EB7E0C80B48D2B7AF496C /* ConvertView.swift */; };
-		F238886585BD4CB38BC5DDC4 /* ResistorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEB6C9CE37384EE49390EE8F /* ResistorView.swift */; };
-		CDB51C9286884096BBA673AD /* ConstantsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34B1A906991E4E81B3013CB5 /* ConstantsView.swift */; };
-		0927B2894CAD45A4A56D33C3 /* LedResistorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4605F11FFB274FF5BF942B6F /* LedResistorView.swift */; };
-		212EA101BD3649D4A1383A07 /* OhmsLawView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BD6F1D86C824C38B416E344 /* OhmsLawView.swift */; };
-		AD13E87F6FDA4A158EF22580 /* PercentageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06CD7B433AC74012BDB5A9A4 /* PercentageView.swift */; };
-		2A03842655634795A151ABAF /* ToolsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF5D578908C546BA9DDA8F6B /* ToolsView.swift */; };
-		2A74FE82073342EF976BAC7D /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79CCBFEB3E86475AB54C9EF0 /* RootTabView.swift */; };
-		F3E32A1814C04B65BA25CAFD /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDF10BC5CD194374B9AE8FB7 /* AppTheme.swift */; };
+		D7F4AFFD7CBD40DD988CA712 /* BandSwatch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A100771C5624D53881D20CD /* BandSwatch.swift */; };
+		63D208F4E47B4A2C81646633 /* DisplayValue.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADCFCFE053C746AF8C15C534 /* DisplayValue.swift */; };
+		999C3E55DC5F451DB301501F /* ConvertItApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5373B060C8EC42B9A40736D2 /* ConvertItApp.swift */; };
+		5E33F15C94214ECD9A5CEE5B /* CalculatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0207054D49394C3FAD8D7D8E /* CalculatorView.swift */; };
+		760F5FF0CE814B15A312C835 /* ConvertView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E925DE27A5E04D0EA4A14D6D /* ConvertView.swift */; };
+		428B743D10744AAD8D2343F0 /* ResistorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D1B0A8BAEB045799A1D830A /* ResistorView.swift */; };
+		228BFCA37817413D97D6C57A /* CapacitorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDF82A5177654CB89145AA84 /* CapacitorView.swift */; };
+		94689EB8489444E988F53E1B /* ConstantsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48329F8356494FAC9FCC447E /* ConstantsView.swift */; };
+		E6BD205C40D54A49B3160F7C /* DecibelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D5CC85D8A34637B84A48C8 /* DecibelView.swift */; };
+		440EC71004DC43D9A138384D /* LedResistorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6F256367EFC4518B0C60CFD /* LedResistorView.swift */; };
+		E59333335BC844ADB0B4C08F /* NumberBaseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFB286789B374C94BCAF1227 /* NumberBaseView.swift */; };
+		69CC3D2DE0A248619DE0FC7D /* OhmsLawView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B70AAD9190E407DA8E4D5C7 /* OhmsLawView.swift */; };
+		FBE472E58C644812B8ED866E /* PercentageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 745AB9DB05C4433D8841F923 /* PercentageView.swift */; };
+		FF01E352687A4954B2C1D003 /* TipTaxView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6758E7BF62884DD1AE41BBC4 /* TipTaxView.swift */; };
+		B255C2FEEC4A44F79A86530E /* ToolsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 575E96B8B31548449791D38C /* ToolsView.swift */; };
+		CBFAB82AE94E4971953C4BD1 /* VoltageDividerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1821B282698442FBB14E9EB7 /* VoltageDividerView.swift */; };
+		F35C0C21582F44F0B437964B /* WireAWGView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 708EAF4E08CD45749465D16E /* WireAWGView.swift */; };
+		3750E06A854343B193B3376E /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E04D2EFA02A4C5BA5F9E7D1 /* RootTabView.swift */; };
+		123CD42AD1D4426D8E3E3AC4 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748E0D7F4319489889B5F20F /* AppTheme.swift */; };
 		652952602A8040B19E742AE8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 552952602A8040B19E742AE7 /* Assets.xcassets */; };
 		C138AE5FB70F415DB2D7B55C /* ConvertCore in Frameworks */ = {isa = PBXBuildFile; productRef = D138AE5FB70F415DB2D7B55D /* ConvertCore */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		13719EF2DB09438EA0B234BD /* ConvertIt.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ConvertIt.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		E2D50EA9F9B04EC582C1EB6E /* BandSwatch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BandSwatch.swift; sourceTree = "<group>"; };
-		B94DC4C004634FD88AABAB85 /* DisplayValue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayValue.swift; sourceTree = "<group>"; };
-		2FEF4BDC3E284ED4802B839B /* ConvertItApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConvertItApp.swift; sourceTree = "<group>"; };
-		72661F3A0970421F8DF186B1 /* CalculatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculatorView.swift; sourceTree = "<group>"; };
-		779EB7E0C80B48D2B7AF496C /* ConvertView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConvertView.swift; sourceTree = "<group>"; };
-		AEB6C9CE37384EE49390EE8F /* ResistorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResistorView.swift; sourceTree = "<group>"; };
-		34B1A906991E4E81B3013CB5 /* ConstantsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstantsView.swift; sourceTree = "<group>"; };
-		4605F11FFB274FF5BF942B6F /* LedResistorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LedResistorView.swift; sourceTree = "<group>"; };
-		8BD6F1D86C824C38B416E344 /* OhmsLawView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OhmsLawView.swift; sourceTree = "<group>"; };
-		06CD7B433AC74012BDB5A9A4 /* PercentageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PercentageView.swift; sourceTree = "<group>"; };
-		FF5D578908C546BA9DDA8F6B /* ToolsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolsView.swift; sourceTree = "<group>"; };
-		79CCBFEB3E86475AB54C9EF0 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
-		EDF10BC5CD194374B9AE8FB7 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		4A100771C5624D53881D20CD /* BandSwatch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BandSwatch.swift; sourceTree = "<group>"; };
+		ADCFCFE053C746AF8C15C534 /* DisplayValue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayValue.swift; sourceTree = "<group>"; };
+		5373B060C8EC42B9A40736D2 /* ConvertItApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConvertItApp.swift; sourceTree = "<group>"; };
+		0207054D49394C3FAD8D7D8E /* CalculatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculatorView.swift; sourceTree = "<group>"; };
+		E925DE27A5E04D0EA4A14D6D /* ConvertView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConvertView.swift; sourceTree = "<group>"; };
+		7D1B0A8BAEB045799A1D830A /* ResistorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResistorView.swift; sourceTree = "<group>"; };
+		CDF82A5177654CB89145AA84 /* CapacitorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CapacitorView.swift; sourceTree = "<group>"; };
+		48329F8356494FAC9FCC447E /* ConstantsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstantsView.swift; sourceTree = "<group>"; };
+		B3D5CC85D8A34637B84A48C8 /* DecibelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DecibelView.swift; sourceTree = "<group>"; };
+		D6F256367EFC4518B0C60CFD /* LedResistorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LedResistorView.swift; sourceTree = "<group>"; };
+		CFB286789B374C94BCAF1227 /* NumberBaseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NumberBaseView.swift; sourceTree = "<group>"; };
+		9B70AAD9190E407DA8E4D5C7 /* OhmsLawView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OhmsLawView.swift; sourceTree = "<group>"; };
+		745AB9DB05C4433D8841F923 /* PercentageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PercentageView.swift; sourceTree = "<group>"; };
+		6758E7BF62884DD1AE41BBC4 /* TipTaxView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipTaxView.swift; sourceTree = "<group>"; };
+		575E96B8B31548449791D38C /* ToolsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolsView.swift; sourceTree = "<group>"; };
+		1821B282698442FBB14E9EB7 /* VoltageDividerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoltageDividerView.swift; sourceTree = "<group>"; };
+		708EAF4E08CD45749465D16E /* WireAWGView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WireAWGView.swift; sourceTree = "<group>"; };
+		7E04D2EFA02A4C5BA5F9E7D1 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		748E0D7F4319489889B5F20F /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
 		552952602A8040B19E742AE7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -70,66 +82,72 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
-		F81E5431CDBA4370AE3FC33B /* Calculator */ = {
+		BEA782BC9ECA43C09F2D9731 /* Calculator */ = {
 			isa = PBXGroup;
 			children = (
-				72661F3A0970421F8DF186B1 /* CalculatorView.swift */,
+				0207054D49394C3FAD8D7D8E /* CalculatorView.swift */,
 			);
 			path = Calculator;
 			sourceTree = "<group>";
 		};
-		177C3E1C1A834C1EB8BA153B /* Convert */ = {
+		0A64E4BC644F4D7DA062A3D4 /* Convert */ = {
 			isa = PBXGroup;
 			children = (
-				779EB7E0C80B48D2B7AF496C /* ConvertView.swift */,
+				E925DE27A5E04D0EA4A14D6D /* ConvertView.swift */,
 			);
 			path = Convert;
 			sourceTree = "<group>";
 		};
-		C4D3D67DAD354C6C9552637D /* Resistor */ = {
+		4E84FF3C08C1481A8198BD36 /* Resistor */ = {
 			isa = PBXGroup;
 			children = (
-				AEB6C9CE37384EE49390EE8F /* ResistorView.swift */,
+				7D1B0A8BAEB045799A1D830A /* ResistorView.swift */,
 			);
 			path = Resistor;
 			sourceTree = "<group>";
 		};
-		20AB56C03C324AB8ADFD27B9 /* Tools */ = {
+		D575155D50E04A2DB2FC1481 /* Tools */ = {
 			isa = PBXGroup;
 			children = (
-				34B1A906991E4E81B3013CB5 /* ConstantsView.swift */,
-				4605F11FFB274FF5BF942B6F /* LedResistorView.swift */,
-				8BD6F1D86C824C38B416E344 /* OhmsLawView.swift */,
-				06CD7B433AC74012BDB5A9A4 /* PercentageView.swift */,
-				FF5D578908C546BA9DDA8F6B /* ToolsView.swift */,
+				CDF82A5177654CB89145AA84 /* CapacitorView.swift */,
+				48329F8356494FAC9FCC447E /* ConstantsView.swift */,
+				B3D5CC85D8A34637B84A48C8 /* DecibelView.swift */,
+				D6F256367EFC4518B0C60CFD /* LedResistorView.swift */,
+				CFB286789B374C94BCAF1227 /* NumberBaseView.swift */,
+				9B70AAD9190E407DA8E4D5C7 /* OhmsLawView.swift */,
+				745AB9DB05C4433D8841F923 /* PercentageView.swift */,
+				6758E7BF62884DD1AE41BBC4 /* TipTaxView.swift */,
+				575E96B8B31548449791D38C /* ToolsView.swift */,
+				1821B282698442FBB14E9EB7 /* VoltageDividerView.swift */,
+				708EAF4E08CD45749465D16E /* WireAWGView.swift */,
 			);
 			path = Tools;
 			sourceTree = "<group>";
 		};
-		D050989A34164D6EBE8A4D24 /* Components */ = {
+		C9D3F448550F42D1A246C91F /* Components */ = {
 			isa = PBXGroup;
 			children = (
-				E2D50EA9F9B04EC582C1EB6E /* BandSwatch.swift */,
-				B94DC4C004634FD88AABAB85 /* DisplayValue.swift */,
+				4A100771C5624D53881D20CD /* BandSwatch.swift */,
+				ADCFCFE053C746AF8C15C534 /* DisplayValue.swift */,
 			);
 			path = Components;
 			sourceTree = "<group>";
 		};
-		1819BAF9C27A4264B7F38DB7 /* Features */ = {
+		A52DB2695EB14746987BD23B /* Features */ = {
 			isa = PBXGroup;
 			children = (
-				F81E5431CDBA4370AE3FC33B /* Calculator */,
-				177C3E1C1A834C1EB8BA153B /* Convert */,
-				C4D3D67DAD354C6C9552637D /* Resistor */,
-				20AB56C03C324AB8ADFD27B9 /* Tools */,
+				BEA782BC9ECA43C09F2D9731 /* Calculator */,
+				0A64E4BC644F4D7DA062A3D4 /* Convert */,
+				4E84FF3C08C1481A8198BD36 /* Resistor */,
+				D575155D50E04A2DB2FC1481 /* Tools */,
 			);
 			path = Features;
 			sourceTree = "<group>";
 		};
-		0DB9E08638174F4FA0290A74 /* Theme */ = {
+		C60B5ADC85024494B2F7AD10 /* Theme */ = {
 			isa = PBXGroup;
 			children = (
-				EDF10BC5CD194374B9AE8FB7 /* AppTheme.swift */,
+				748E0D7F4319489889B5F20F /* AppTheme.swift */,
 			);
 			path = Theme;
 			sourceTree = "<group>";
@@ -137,12 +155,12 @@
 		76F850B31B6843BC9EE6F8EA /* ConvertIt */ = {
 			isa = PBXGroup;
 			children = (
-				D050989A34164D6EBE8A4D24 /* Components */,
-				1819BAF9C27A4264B7F38DB7 /* Features */,
-				0DB9E08638174F4FA0290A74 /* Theme */,
+				C9D3F448550F42D1A246C91F /* Components */,
+				A52DB2695EB14746987BD23B /* Features */,
+				C60B5ADC85024494B2F7AD10 /* Theme */,
 				552952602A8040B19E742AE7 /* Assets.xcassets */,
-				2FEF4BDC3E284ED4802B839B /* ConvertItApp.swift */,
-				79CCBFEB3E86475AB54C9EF0 /* RootTabView.swift */,
+				5373B060C8EC42B9A40736D2 /* ConvertItApp.swift */,
+				7E04D2EFA02A4C5BA5F9E7D1 /* RootTabView.swift */,
 			);
 			path = ConvertIt;
 			sourceTree = "<group>";
@@ -222,19 +240,25 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				1DCD9CE130404FB7AB04D0F6 /* BandSwatch.swift in Sources */,
-				0FA85B11D3254CDEBB0A70E9 /* DisplayValue.swift in Sources */,
-				3AB290CEC7C94F04BCBD3335 /* ConvertItApp.swift in Sources */,
-				116D3BD5AA8C42B2AAC4D7F9 /* CalculatorView.swift in Sources */,
-				1C85669B178949CBB9A16CEA /* ConvertView.swift in Sources */,
-				F238886585BD4CB38BC5DDC4 /* ResistorView.swift in Sources */,
-				CDB51C9286884096BBA673AD /* ConstantsView.swift in Sources */,
-				0927B2894CAD45A4A56D33C3 /* LedResistorView.swift in Sources */,
-				212EA101BD3649D4A1383A07 /* OhmsLawView.swift in Sources */,
-				AD13E87F6FDA4A158EF22580 /* PercentageView.swift in Sources */,
-				2A03842655634795A151ABAF /* ToolsView.swift in Sources */,
-				2A74FE82073342EF976BAC7D /* RootTabView.swift in Sources */,
-				F3E32A1814C04B65BA25CAFD /* AppTheme.swift in Sources */,
+				D7F4AFFD7CBD40DD988CA712 /* BandSwatch.swift in Sources */,
+				63D208F4E47B4A2C81646633 /* DisplayValue.swift in Sources */,
+				999C3E55DC5F451DB301501F /* ConvertItApp.swift in Sources */,
+				5E33F15C94214ECD9A5CEE5B /* CalculatorView.swift in Sources */,
+				760F5FF0CE814B15A312C835 /* ConvertView.swift in Sources */,
+				428B743D10744AAD8D2343F0 /* ResistorView.swift in Sources */,
+				228BFCA37817413D97D6C57A /* CapacitorView.swift in Sources */,
+				94689EB8489444E988F53E1B /* ConstantsView.swift in Sources */,
+				E6BD205C40D54A49B3160F7C /* DecibelView.swift in Sources */,
+				440EC71004DC43D9A138384D /* LedResistorView.swift in Sources */,
+				E59333335BC844ADB0B4C08F /* NumberBaseView.swift in Sources */,
+				69CC3D2DE0A248619DE0FC7D /* OhmsLawView.swift in Sources */,
+				FBE472E58C644812B8ED866E /* PercentageView.swift in Sources */,
+				FF01E352687A4954B2C1D003 /* TipTaxView.swift in Sources */,
+				B255C2FEEC4A44F79A86530E /* ToolsView.swift in Sources */,
+				CBFAB82AE94E4971953C4BD1 /* VoltageDividerView.swift in Sources */,
+				F35C0C21582F44F0B437964B /* WireAWGView.swift in Sources */,
+				3750E06A854343B193B3376E /* RootTabView.swift in Sources */,
+				123CD42AD1D4426D8E3E3AC4 /* AppTheme.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
