@@ -688,6 +688,10 @@
   color: #fff;
 }
 
+.confirm-panel h3 {
+  margin-bottom: 0.85rem;
+}
+
 .confirm-panel .muted {
   color: rgba(243, 250, 246, 0.7);
 }
