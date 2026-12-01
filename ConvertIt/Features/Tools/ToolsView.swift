@@ -7,10 +7,18 @@ struct ToolsView: View {
                 Section("Circuits") {
                     toolLink("Ohm’s Law", "Solve V, I, R, and power", "bolt.fill") { OhmsLawView() }
                     toolLink("LED Resistor", "Series resistor from Vs, Vf, If", "lightbulb.fill") { LedResistorView() }
+                    toolLink("LED String", "n LEDs in series → R", "lightbulb.2") { LEDStringView() }
                     toolLink("Voltage Divider", "Vin, R1, R2 → Vout", "slider.horizontal.3") { VoltageDividerView() }
                     toolLink("Current Divider", "Itotal, R1, R2 → I1, I2", "arrow.triangle.branch") { CurrentDividerView() }
+                    toolLink("Resistor Network", "Quick series / parallel", "circle.grid.2x2") { ResistorNetworkView() }
+                    toolLink("Wheatstone Bridge", "Vout and balance Rx", "circle.hexagongrid") { WheatstoneView() }
+                    toolLink("Op-Amp Gain", "Inverting / non-inverting", "plus.forwardslash.minus") { OpAmpGainView() }
                     toolLink("Capacitor", "Code decode and reactance Xc", "memorychip") { CapacitorView() }
                     toolLink("Inductor", "XL = 2πfL", "waveform") { InductorView() }
+                    toolLink("RC Time Constant", "τ, 3τ, 5τ", "timer") { RCTimeConstantView() }
+                    toolLink("LC Resonance", "f₀ = 1/(2π√LC)", "antenna.radiowaves.left.and.right") { LCResonanceView() }
+                    toolLink("RMS / Peak", "Sine, square, triangle", "chart.line.uptrend.xyaxis") { RMSPeakView() }
+                    toolLink("PCB Trace Width", "IPC-2221 external approx.", "rectangle.split.3x1") { PCBTraceView() }
                     toolLink("Wire AWG", "Diameter, area, Ω/km", "line.3.horizontal") { WireAWGView() }
                     toolLink("Duty Cycle", "PWM high/low or f + %", "chart.bar.xaxis") { DutyCycleView() }
                     toolLink("Battery Runtime", "mAh ÷ mA → hours", "battery.100") { BatteryRuntimeView() }
@@ -21,7 +29,14 @@ struct ToolsView: View {
                     toolLink("Decibel Gain", "Ratio ↔ dB (V or P)", "waveform.path") { DecibelView() }
                     toolLink("Frequency", "f ↔ T and wavelength", "metronome") { FrequencyPeriodView() }
                     toolLink("Number Base", "Bin · Oct · Dec · Hex", "number") { NumberBaseView() }
+                    toolLink("RGB / Hex", "Color code conversion", "paintpalette") { RGBHexView() }
                     toolLink("Tip & Tax", "Bill totals with tip and tax", "dollarsign.circle") { TipTaxView() }
+                }
+
+                Section("Everyday") {
+                    toolLink("BMI", "Metric or imperial", "figure.stand") { BMIView() }
+                    toolLink("Fuel Economy", "L/100km ↔ MPG", "fuelpump") { FuelEconomyView() }
+                    toolLink("Cooking Scale", "Scale recipe amounts", "fork.knife") { CookingScaleView() }
                 }
 
                 Section("Reference") {
