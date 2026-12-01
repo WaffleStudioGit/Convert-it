@@ -82,4 +82,15 @@ extension View {
             .background(CIColor.grouped)
             .tint(CIColor.accent)
     }
+
+    /// Shared navigation chrome for Tools detail screens.
+    func toolChrome(_ title: String) -> some View {
+        self
+            .gruvboxFormChrome()
+            .navigationTitle(title)
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbarBackground(CIColor.elevated, for: .navigationBar)
+            .toolbarBackground(.visible, for: .navigationBar)
+            .toolbarColorScheme(.dark, for: .navigationBar)
+    }
 }

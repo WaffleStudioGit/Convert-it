@@ -31,7 +31,7 @@ swift test
 | **Convert** | Live dual-pane unit conversion (length, mass, temperature, volume, area, time, speed, data, angle, energy, pressure) with category chips and swap |
 | **Calculate** | Fraction calculator — exact rationals, mixed numbers (`1 1/2`), simplify, mixed ↔ improper toggle |
 | **Resistor** | Tap-band graphic → Ω (4/5/6-band), Ω → colors (supports `4.7k`), series/parallel editor |
-| **Tools** | Ohm’s law, LED, dividers, capacitor/inductor, AWG, duty cycle, battery runtime, dB, frequency, number bases, tip & tax, percentage, constants |
+| **Tools** | Large electronics/math/everyday suite — RC/LC, op-amp, Wheatstone, RMS, PCB trace, RGB/hex, BMI, fuel, cooking scale, and prior helpers |
 
 ## Architecture
 
@@ -39,7 +39,7 @@ swift test
 ConvertIt.xcodeproj          # iOS app
 ConvertIt/                   # SwiftUI shell (tabs, screens, theme)
 ConvertCore/                 # Pure Swift domain library (SPM)
-  Sources/ConvertCore/       # Fraction, Units, Resistor, Electronics, MoreTools
+  Sources/ConvertCore/       # Fraction, Units, Resistor, Electronics, MoreTools, ExtraTools
   Tests/ConvertCoreTests/    # Unit tests
 ```
 
