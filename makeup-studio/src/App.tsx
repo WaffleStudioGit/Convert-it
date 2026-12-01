@@ -92,6 +92,11 @@ export default function App() {
     [passes],
   )
 
+  const openSlotCount = useMemo(
+    () => slots.filter((s) => !bookings.some((b) => b.slotId === s.id)).length,
+    [slots, bookings],
+  )
+
   const filteredSlots = useMemo(() => {
     return slots
       .filter((s) => !bookings.some((b) => b.slotId === s.id))
@@ -317,7 +322,7 @@ export default function App() {
             </div>
             <div className="stat">
               <span>Open slots</span>
-              <strong>{filteredSlots.length}</strong>
+              <strong>{openSlotCount}</strong>
             </div>
           </section>
 
